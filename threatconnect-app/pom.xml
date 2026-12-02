@@ -70,7 +70,7 @@
 		<version.apache-http>4.4.1</version.apache-http>
 		<version.apache-commons>3.6</version.apache-commons>
 		<version.jedis>5.2.0</version.jedis>
-		<version.jackson>2.18.3</version.jackson>
+		<version.jackson>2.18.9</version.jackson>
 	</properties>
 
 	<profiles>
